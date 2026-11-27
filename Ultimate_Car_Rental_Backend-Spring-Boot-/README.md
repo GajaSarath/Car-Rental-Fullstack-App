@@ -754,9 +754,6 @@ Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
 ### 🤝 Contributors
 
-<a href="https://github.com/Shadhai/Ultimate_Car_Rental_Backend-Spring-Boot-/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Shadhai/Ultimate_Car_Rental_Backend-Spring-Boot-" />
-</a>
 
 *Made with [contrib.rocks](https://contrib.rocks)*
 
@@ -764,7 +761,7 @@ Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f7971e,50:16213e,100:0d1117&height=120&section=footer" width="100%" />
 
-**Built with ☕ + ❤️ by [Shadhai](https://github.com/Shadhai)**
+**Built with ☕ + ❤️ by [G Sarath Babu](https://github.com/GajaSarath)**
 
 *The backend that keeps the fleet rolling. Drop a ⭐ if it got you moving!*
 
