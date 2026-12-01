@@ -746,11 +746,6 @@ Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-### ⭐ Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Shadhai/Ultimate_Car_Rental_Backend-Spring-Boot-&type=Date)](https://star-history.com/#Shadhai/Ultimate_Car_Rental_Backend-Spring-Boot-&Date)
-
----
 
 ### 🤝 Contributors
 ---
