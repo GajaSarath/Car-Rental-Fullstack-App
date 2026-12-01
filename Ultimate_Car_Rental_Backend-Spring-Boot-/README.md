@@ -753,10 +753,6 @@ Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 ---
 
 ### 🤝 Contributors
-
-
-*Made with [contrib.rocks](https://contrib.rocks)*
-
 ---
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f7971e,50:16213e,100:0d1117&height=120&section=footer" width="100%" />
