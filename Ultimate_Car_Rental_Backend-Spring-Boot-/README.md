@@ -12,7 +12,7 @@
 </p>
 
 <h3>⚙️ A production-grade open-source alternative to RENTALL, RentWorks & TSD Rental backends</h3>
-<p>Built for <strong>Java developers, full-stack teams & car rental businesses</strong> — a fully-featured Spring Boot 3 REST API powering vehicle management, customer authentication, booking workflows, payment processing, and fleet administration — the backend engine behind the <a href="https://github.com/Shadhai/CARRENTAL-FRONTEND">CARRENTAL-FRONTEND</a>.</p>
+<p>Built for <strong>Java developers, full-stack teams & car rental businesses</strong> — a fully-featured Spring Boot 3 REST API powering vehicle management, customer authentication, booking workflows, payment processing, and fleet administration — the backend engine behind the <a href="https://github.com/GajaSarath/CARRENTAL-FRONTEND">CARRENTAL-FRONTEND</a>.</p>
 
 <p align="center">
   <a href="#-quick-start"><img src="https://img.shields.io/badge/Quick%20Start-▶%20Get%20Running-f7971e?style=for-the-badge&labelColor=0d1117" /></a>
@@ -156,7 +156,7 @@ graph TD
 ### Step 1 — Clone
 
 ```bash
-git clone https://github.com/Shadhai/Ultimate_Car_Rental_Backend-Spring-Boot-.git
+git clone https://github.com/GajaSarath/Ultimate_Car_Rental_Backend-Spring-Boot-.git
 cd Ultimate_Car_Rental_Backend-Spring-Boot-
 ```
 
@@ -637,7 +637,7 @@ open target/site/jacoco/index.html
 # 1. Fork the repository on GitHub
 
 # 2. Clone your fork
-git clone https://github.com/<Shadhai>/Ultimate_Car_Rental_Backend-Spring-Boot-.git
+git clone https://github.com/<GajaSarath>/Ultimate_Car_Rental_Backend-Spring-Boot-.git
 
 # 3. Create a feature branch
 git checkout -b feature/your-feature-name
