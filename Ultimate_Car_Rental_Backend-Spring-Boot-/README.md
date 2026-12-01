@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/github/stars/Ultimate_Car_Rental_Backend-Spring-Boot-?style=for-the-badge&logo=github&color=yellow" />
+  <img src="https://img.shields.io/github/stars/GajaSarath/Ultimate_Car_Rental_Backend-Spring-Boot-?style=for-the-badge&logo=github&color=yellow" />
 </p>
 
 <h3>⚙️ A production-grade open-source alternative to RENTALL, RentWorks & TSD Rental backends</h3>
@@ -637,7 +637,7 @@ open target/site/jacoco/index.html
 # 1. Fork the repository on GitHub
 
 # 2. Clone your fork
-git clone https://github.com/<GajaSarath>/Ultimate_Car_Rental_Backend-Spring-Boot-.git
+git clone https://github.com/GajaSarath/Ultimate_Car_Rental_Backend-Spring-Boot-.git
 
 # 3. Create a feature branch
 git checkout -b feature/your-feature-name
